@@ -15,7 +15,7 @@
   - Drugs: `71` train / `10` val / `20` test
   - Cells: `44` train / `6` val / `10` test (`MDA-MB-468` pinned to train because `NCI-60_landmark_gex.csv` maps it to `MDA_N`)
   - Test split sizes: `LPO` `15,342` · `LCO` `17,002` · `LODO` `57,244` · `LDO` `7,437` · `LDCO` `14,426`
-- **Leakage purge before pretraining:** Removed `289` DTP NSCs (`110` InChIKey-14 matches + SMILES/name matches to ALMANAC val/test drugs) and all `16` val/test cells.
+- **Leakage purge before pretraining:** Removed `289` DTP NSCs (`110` InChIKey-14 matches + SMILES/name matches to ALMANAC val/test drugs) and all `16` val/test cells. Removed also intersection with ALMANAC training set. This may hurt the training because model may learn cross dataset shift from that data.  
 
 ## ALMANAC 4×4 Baselines (`RMSE / r`)
 Source: `results/baseline_results_v1.json`
@@ -28,4 +28,4 @@ Source: `results/baseline_results_v1.json`
 | MoLFormer Ridge + Bliss | 10.80 / 0.901 | 13.94 / 0.805 | 18.52 / 0.739 | 23.49 / 0.611 | 19.57 / 0.646 |
 | MoLFormer RBF-KRR + Bliss | 10.80 / 0.901 | 13.94 / 0.805 | 18.43 / 0.735 | 23.11 / 0.604 | 19.75 / 0.640 |
 
-*Single-agent linear/kernel checks (Ridge, RBF-KRR, NNLS across ALMANAC, PRISM1/2, and 57k DTP) are in `scripts/03_baselines_krr_ridge_nnls.py` and `results/b1_b2_model_shootout.csv` / `results/b4_almanac_transfer.csv` if needed later (short summary: on ALMANAC mono 5-fold CV, bio-vector Oracle NNLS gets `R² = 0.921`, MoLFormer NNLS `0.195`, RBF-KRR `0.216`; on 57k DTP, Ridge gets `0.299` and Nyström-RBF `0.404`).*
+And to be honest about baselines vs models: Models are predicting responses on doses spanning 5 orders of magnitude while baselines are given slots (already have cue about which dose is going to be potent - third one)

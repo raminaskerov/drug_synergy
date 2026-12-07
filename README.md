@@ -35,6 +35,7 @@ Both version's performance improved and beat even my pretrained DeepSynBa versio
 And looking to encodings, things were a bit clearer. At the 256-d encoder layer, original and OHE DeepSynBa stay aligned with biology (`ρ ≈ 0.38`) instead being arbitrary IDs as I assumed. Pretrained version had alignment with drug features (`ρ ≈ 0.57`) and almost no relationship to biological features (`ρ ≈ 0.05`) - that's why NNLS gave smaller improvement when I apply it to pretrained version. And this may prove in interesting way that the pretraining worked - with higher drug diversity, model may use features. Although in our case, features appear to be not that helpful and directs attention to the richer representation direction. But with higher diversity as prerequisite this time.
 
 My conclusion is that it may not prove that there is no recipe taking you from chemical features to biological ones but it shows hard limitations of SMILES derived features. But additions like cell's chemical features, especially pathways or features of proteins that matters for drug's mechanism of action may help overcome this limitation. 
+And my basic idea of patching unseen drug problem with seen ones before using model's complicated warping did not work as much I expected. Perhaps improving understanding with mechanistic interpretability would give better idea about which part of the model needs to be patched and how. 
 
 
 ---
