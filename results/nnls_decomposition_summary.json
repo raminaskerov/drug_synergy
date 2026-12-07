@@ -1,0 +1,68 @@
+{
+  "ldo_decomposition_normal_dsb_40m": {
+    "A_native": {
+      "n": 7437,
+      "rmse_4x4": 29.585,
+      "r2_4x4": -0.0538,
+      "r_4x4": 0.3895,
+      "rmse_3x3": 33.723,
+      "mono_rmse": 25.063,
+      "mono_r2": -0.1006,
+      "mono_r": 0.3695,
+      "bliss_r": 0.0145
+    },
+    "B_input_70d_span": {
+      "n": 7437,
+      "rmse_4x4": 30.017,
+      "r2_4x4": -0.0848,
+      "r_4x4": 0.3774,
+      "rmse_3x3": 34.163,
+      "mono_rmse": 25.534,
+      "mono_r2": -0.1423,
+      "mono_r": 0.3527,
+      "bliss_r": 0.0191
+    },
+    "C_input_simplex": {
+      "n": 7437,
+      "rmse_4x4": 26.353,
+      "r2_4x4": 0.1639,
+      "r_4x4": 0.5397,
+      "rmse_3x3": 30.191,
+      "mono_rmse": 22.014,
+      "mono_r2": 0.1509,
+      "mono_r": 0.5447,
+      "bliss_r": 0.0363
+    },
+    "D_256d_simplex": {
+      "n": 7437,
+      "rmse_4x4": 25.508,
+      "r2_4x4": 0.2166,
+      "r_4x4": 0.5438,
+      "rmse_3x3": 29.409,
+      "mono_rmse": 20.922,
+      "mono_r2": 0.2331,
+      "mono_r": 0.5582,
+      "bliss_r": 0.0367
+    }
+  },
+  "geometry_256d": {
+    "Normal DSB (40.9M)": {
+      "rho_Z_X_train": 0.4302,
+      "rho_Z_X_test": 0.5513,
+      "rho_Z_Bio_train": 0.3763,
+      "rho_Z_Bio_cross": 0.1921
+    },
+    "OHE DSB (40.5M)": {
+      "rho_Z_X_train": 0.1441,
+      "rho_Z_X_test": -0.0455,
+      "rho_Z_Bio_train": 0.3914,
+      "rho_Z_Bio_cross": 0.0425
+    },
+    "Pretrain+FT 40.9M (free)": {
+      "rho_Z_X_train": 0.5247,
+      "rho_Z_X_test": 0.5733,
+      "rho_Z_Bio_train": 0.0464,
+      "rho_Z_Bio_cross": 0.1607
+    }
+  }
+}

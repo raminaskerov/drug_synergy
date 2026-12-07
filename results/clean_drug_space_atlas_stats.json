@@ -1,0 +1,711 @@
+{
+  "n_total_unique_clean_drugs": 62068,
+  "dataset_counts": {
+    "NCI-60": 57463,
+    "PRISM1-only": 3001,
+    "PRISM2": 1217,
+    "GDSC": 172,
+    "NCI-ALMANAC": 138,
+    "DeepDDS/O'Neil": 77
+  },
+  "n_curated": 4605,
+  "n_oncology_curated": 447,
+  "n_non_oncology_curated": 4158,
+  "pca_intrinsic_dims": {
+    "molformer_768d": {
+      "0.5": 19,
+      "0.8": 75,
+      "0.9": 142,
+      "0.95": ">200"
+    },
+    "nci60_gi50_60cells": {
+      "0.5": 1,
+      "0.8": 1,
+      "0.9": 8,
+      "0.95": 25
+    },
+    "prism2_auc": {
+      "0.5": 1,
+      "0.8": 65,
+      "0.9": 155,
+      "0.95": ">200"
+    },
+    "prism1_lfc": {
+      "0.5": 1,
+      "0.8": 70,
+      "0.9": ">200",
+      "0.95": ">200"
+    }
+  },
+  "linear_probe_r2": {
+    "Aromatic atom fraction": {
+      "n": 62068,
+      "r2": 0.9278,
+      "r": 0.9632
+    },
+    "Heteroatom fraction": {
+      "n": 62068,
+      "r2": 0.8715,
+      "r": 0.9335
+    },
+    "Branching": {
+      "n": 62068,
+      "r2": 0.794,
+      "r": 0.8911
+    },
+    "Molecular size (log heavy atoms)": {
+      "n": 62068,
+      "r2": 0.8267,
+      "r": 0.9092
+    },
+    "Ring count": {
+      "n": 62068,
+      "r2": 0.8006,
+      "r": 0.8948
+    },
+    "Double bonds": {
+      "n": 62068,
+      "r2": 0.7532,
+      "r": 0.8678
+    },
+    "Halogen count": {
+      "n": 62068,
+      "r2": 0.6924,
+      "r": 0.8321
+    },
+    "Stereocenters (@)": {
+      "n": 62068,
+      "r2": 0.6546,
+      "r": 0.8091
+    },
+    "NCI-60 median pGI50 (potency, >=40 cells)": {
+      "n": 57269,
+      "r2": 0.1941,
+      "r": 0.4406,
+      "r2_full768": 0.3119,
+      "r_full768": 0.5586
+    },
+    "NCI-60 cell selectivity (std GI50)": {
+      "n": 57269,
+      "r2": 0.1071,
+      "r": 0.3273,
+      "r2_full768": 0.1813,
+      "r_full768": 0.4261
+    },
+    "PRISM2 potency (1 - med AUC)": {
+      "n": 1384,
+      "r2": 0.0902,
+      "r": 0.3003,
+      "r2_full768": 0.1061,
+      "r_full768": 0.3266
+    },
+    "PRISM2 cell selectivity (std AUC)": {
+      "n": 1384,
+      "r2": 0.023,
+      "r": 0.1522,
+      "r2_full768": 0.0351,
+      "r_full768": 0.1884
+    },
+    "PRISM1 potency (-med LFC)": {
+      "n": 4506,
+      "r2": 0.0418,
+      "r": 0.205,
+      "r2_full768": 0.0666,
+      "r_full768": 0.2609
+    },
+    "PRISM1 cell selectivity (std LFC)": {
+      "n": 4506,
+      "r2": 0.1062,
+      "r": 0.3261,
+      "r2_full768": 0.1309,
+      "r_full768": 0.3625
+    }
+  },
+  "oncology_vs_non_oncology": {
+    "PRISM2_oncology_potency_768": {
+      "n": 259,
+      "r2": 0.195,
+      "r": 0.4497
+    },
+    "PRISM2_non_oncology_potency_768": {
+      "n": 1125,
+      "r2": 0.0862,
+      "r": 0.2943
+    },
+    "PRISM2_oncology_sel_768": {
+      "n": 259,
+      "r2": -0.0133,
+      "r": 0.107
+    },
+    "PRISM2_non_oncology_sel_768": {
+      "n": 1125,
+      "r2": 0.0407,
+      "r": 0.2018
+    },
+    "PRISM1_oncology_potency_768": {
+      "n": 349,
+      "r2": 0.1168,
+      "r": 0.3622
+    },
+    "PRISM1_non_oncology_potency_768": {
+      "n": 4157,
+      "r2": 0.0428,
+      "r": 0.2073
+    },
+    "PRISM2_onc_mean_pot": 0.1258,
+    "PRISM2_non_mean_pot": 0.0362,
+    "PRISM2_onc_mean_sel": 0.153,
+    "PRISM2_non_mean_sel": 0.1684
+  },
+  "clusters_12": [
+    {
+      "cluster": 5,
+      "size": 5870,
+      "pct_curated": 13.56,
+      "n_curated": 796,
+      "n_almanac": 15,
+      "n_deepdds": 52,
+      "n_gdsc": 101,
+      "n_prism2": 284,
+      "n_prism1": 344,
+      "med_heavy": 32.0,
+      "med_arom": 55.0,
+      "med_hetero": 27.3,
+      "med_rings": 4.0,
+      "mean_hal": 1.42,
+      "med_stereo": 0.0,
+      "pct_metal": 0.1,
+      "pct_ps": 27.8,
+      "med_nci_pgi50": 5.34,
+      "med_nci_sel": 0.28,
+      "top_moas": {
+        "EGFR inhibitor": 30,
+        "PI3K inhibitor": 23,
+        "Aurora kinase inhibitor": 17
+      },
+      "examples": [
+        "erlotinib",
+        "vemurafenib",
+        "mepacrine",
+        "sorafenib"
+      ]
+    },
+    {
+      "cluster": 10,
+      "size": 5503,
+      "pct_curated": 11.85,
+      "n_curated": 652,
+      "n_almanac": 37,
+      "n_deepdds": 3,
+      "n_gdsc": 6,
+      "n_prism2": 141,
+      "n_prism1": 465,
+      "med_heavy": 30.0,
+      "med_arom": 26.9,
+      "med_hetero": 34.1,
+      "med_rings": 2.0,
+      "mean_hal": 0.59,
+      "med_stereo": 0.0,
+      "pct_metal": 1.1,
+      "pct_ps": 32.5,
+      "med_nci_pgi50": 4.0,
+      "med_nci_sel": 0.16,
+      "top_moas": {
+        "bacterial cell wall synthesis inhibitor": 34,
+        "adrenergic receptor antagonist": 21,
+        "angiotensin converting enzyme inhibitor": 19
+      },
+      "examples": [
+        "pralatrexate",
+        "romidepsin",
+        "bortezomib",
+        "CYTIDINE, 5'-DEOXY-5-FLUORO-N-[(PENTYLOXY)CARBONYL]-"
+      ]
+    },
+    {
+      "cluster": 1,
+      "size": 5778,
+      "pct_curated": 9.43,
+      "n_curated": 545,
+      "n_almanac": 6,
+      "n_deepdds": 3,
+      "n_gdsc": 21,
+      "n_prism2": 133,
+      "n_prism1": 382,
+      "med_heavy": 25.0,
+      "med_arom": 58.1,
+      "med_hetero": 25.7,
+      "med_rings": 4.0,
+      "mean_hal": 0.54,
+      "med_stereo": 0.0,
+      "pct_metal": 0.5,
+      "pct_ps": 37.7,
+      "med_nci_pgi50": 4.56,
+      "med_nci_sel": 0.23,
+      "top_moas": {
+        "phosphodiesterase inhibitor": 23,
+        "serotonin receptor antagonist": 23,
+        "dopamine receptor antagonist": 18
+      },
+      "examples": [
+        "imiquimod",
+        "vincristine",
+        "S1241",
+        "axitinib"
+      ]
+    },
+    {
+      "cluster": 6,
+      "size": 5321,
+      "pct_curated": 8.78,
+      "n_curated": 467,
+      "n_almanac": 23,
+      "n_deepdds": 7,
+      "n_gdsc": 7,
+      "n_prism2": 165,
+      "n_prism1": 265,
+      "med_heavy": 30.0,
+      "med_arom": 0.0,
+      "med_hetero": 19.0,
+      "med_rings": 4.0,
+      "mean_hal": 0.16,
+      "med_stereo": 3.0,
+      "pct_metal": 0.7,
+      "pct_ps": 9.7,
+      "med_nci_pgi50": 4.76,
+      "med_nci_sel": 0.23,
+      "top_moas": {
+        "glucocorticoid receptor agonist": 43,
+        "progesterone receptor agonist": 16,
+        "vitamin D receptor agonist": 12
+      },
+      "examples": [
+        "ixabepilone",
+        "NSC:707389",
+        "exemestane",
+        "docetaxel"
+      ]
+    },
+    {
+      "cluster": 2,
+      "size": 5984,
+      "pct_curated": 8.22,
+      "n_curated": 492,
+      "n_almanac": 32,
+      "n_deepdds": 3,
+      "n_gdsc": 1,
+      "n_prism2": 104,
+      "n_prism1": 352,
+      "med_heavy": 17.0,
+      "med_arom": 23.8,
+      "med_hetero": 33.2,
+      "med_rings": 1.0,
+      "mean_hal": 0.7,
+      "med_stereo": 0.0,
+      "pct_metal": 13.6,
+      "pct_ps": 37.5,
+      "med_nci_pgi50": 4.0,
+      "med_nci_sel": 0.16,
+      "top_moas": {
+        "acetylcholine receptor agonist": 18,
+        "acetylcholine receptor antagonist": 15,
+        "adrenergic receptor agonist": 14
+      },
+      "examples": [
+        "Triethylenemelamine",
+        "anastrozole",
+        "altretamine",
+        "mechlorethamine"
+      ]
+    },
+    {
+      "cluster": 0,
+      "size": 4609,
+      "pct_curated": 7.64,
+      "n_curated": 352,
+      "n_almanac": 13,
+      "n_deepdds": 4,
+      "n_gdsc": 3,
+      "n_prism2": 80,
+      "n_prism1": 252,
+      "med_heavy": 27.0,
+      "med_arom": 46.2,
+      "med_hetero": 24.0,
+      "med_rings": 4.0,
+      "mean_hal": 0.2,
+      "med_stereo": 0.0,
+      "pct_metal": 0.5,
+      "pct_ps": 8.7,
+      "med_nci_pgi50": 4.67,
+      "med_nci_sel": 0.26,
+      "top_moas": {
+        "adrenergic receptor agonist": 16,
+        "topoisomerase inhibitor": 12,
+        "estrogen receptor agonist": 8
+      },
+      "examples": [
+        "4-DEMETHOXYDAUNORUBICIN HYDROCHLORIDE",
+        "topotecan",
+        "SN-38",
+        "methoxsalen"
+      ]
+    },
+    {
+      "cluster": 7,
+      "size": 5562,
+      "pct_curated": 6.63,
+      "n_curated": 369,
+      "n_almanac": 3,
+      "n_deepdds": 1,
+      "n_gdsc": 3,
+      "n_prism2": 84,
+      "n_prism1": 278,
+      "med_heavy": 24.0,
+      "med_arom": 68.2,
+      "med_hetero": 16.7,
+      "med_rings": 4.0,
+      "mean_hal": 0.43,
+      "med_stereo": 0.0,
+      "pct_metal": 2.7,
+      "pct_ps": 30.7,
+      "med_nci_pgi50": 4.65,
+      "med_nci_sel": 0.24,
+      "top_moas": {
+        "histamine receptor antagonist": 24,
+        "acetylcholine receptor antagonist": 21,
+        "cyclooxygenase inhibitor": 13
+      },
+      "examples": [
+        "Mitotane",
+        "letrozole",
+        "raloxifene",
+        "AT7867"
+      ]
+    },
+    {
+      "cluster": 3,
+      "size": 5889,
+      "pct_curated": 6.38,
+      "n_curated": 376,
+      "n_almanac": 6,
+      "n_deepdds": 1,
+      "n_gdsc": 4,
+      "n_prism2": 82,
+      "n_prism1": 283,
+      "med_heavy": 21.0,
+      "med_arom": 47.8,
+      "med_hetero": 22.7,
+      "med_rings": 3.0,
+      "mean_hal": 0.29,
+      "med_stereo": 0.0,
+      "pct_metal": 0.4,
+      "pct_ps": 19.0,
+      "med_nci_pgi50": 4.0,
+      "med_nci_sel": 0.19,
+      "top_moas": {
+        "cyclooxygenase inhibitor": 28,
+        "adrenergic receptor antagonist": 18,
+        "dopamine receptor antagonist": 10
+      },
+      "examples": [
+        "Procarbazine hydrochloride",
+        "temozolomide",
+        "lenalidomide",
+        "thalidomide"
+      ]
+    },
+    {
+      "cluster": 11,
+      "size": 3646,
+      "pct_curated": 6.14,
+      "n_curated": 224,
+      "n_almanac": 0,
+      "n_deepdds": 0,
+      "n_gdsc": 5,
+      "n_prism2": 57,
+      "n_prism1": 162,
+      "med_heavy": 25.0,
+      "med_arom": 50.0,
+      "med_hetero": 35.0,
+      "med_rings": 3.0,
+      "mean_hal": 0.71,
+      "med_stereo": 0.0,
+      "pct_metal": 1.5,
+      "pct_ps": 49.8,
+      "med_nci_pgi50": 4.23,
+      "med_nci_sel": 0.21,
+      "top_moas": {
+        "carbonic anhydrase inhibitor": 12,
+        "bacterial antifolate": 6,
+        "diuretic": 4
+      },
+      "examples": [
+        "P22077",
+        "AR-42",
+        "PFI-1",
+        "leflunomide"
+      ]
+    },
+    {
+      "cluster": 9,
+      "size": 3686,
+      "pct_curated": 3.23,
+      "n_curated": 119,
+      "n_almanac": 1,
+      "n_deepdds": 0,
+      "n_gdsc": 8,
+      "n_prism2": 32,
+      "n_prism1": 78,
+      "med_heavy": 24.0,
+      "med_arom": 48.4,
+      "med_hetero": 20.0,
+      "med_rings": 3.0,
+      "mean_hal": 0.56,
+      "med_stereo": 0.0,
+      "pct_metal": 0.3,
+      "pct_ps": 17.4,
+      "med_nci_pgi50": 4.84,
+      "med_nci_sel": 0.26,
+      "top_moas": {
+        "HDAC inhibitor": 6,
+        "histamine receptor antagonist": 5,
+        "retinoid receptor agonist": 4
+      },
+      "examples": [
+        "tamoxifen",
+        "BIBR-1532",
+        "trichostatin-a",
+        "GDC-0810"
+      ]
+    },
+    {
+      "cluster": 4,
+      "size": 4859,
+      "pct_curated": 2.2,
+      "n_curated": 107,
+      "n_almanac": 1,
+      "n_deepdds": 1,
+      "n_gdsc": 6,
+      "n_prism2": 33,
+      "n_prism1": 66,
+      "med_heavy": 24.0,
+      "med_arom": 50.0,
+      "med_hetero": 30.4,
+      "med_rings": 3.0,
+      "mean_hal": 0.59,
+      "med_stereo": 0.0,
+      "pct_metal": 0.7,
+      "pct_ps": 44.5,
+      "med_nci_pgi50": 4.43,
+      "med_nci_sel": 0.22,
+      "top_moas": {
+        "adrenergic receptor agonist": 8,
+        "glutamate receptor antagonist": 4,
+        "histamine receptor antagonist": 4
+      },
+      "examples": [
+        "dacarbazine",
+        "NSC-319726",
+        "PAC-1",
+        "elesclomol"
+      ]
+    },
+    {
+      "cluster": 8,
+      "size": 5361,
+      "pct_curated": 1.98,
+      "n_curated": 106,
+      "n_almanac": 1,
+      "n_deepdds": 2,
+      "n_gdsc": 7,
+      "n_prism2": 22,
+      "n_prism1": 74,
+      "med_heavy": 30.0,
+      "med_arom": 48.4,
+      "med_hetero": 26.1,
+      "med_rings": 4.0,
+      "mean_hal": 0.75,
+      "med_stereo": 0.0,
+      "pct_metal": 0.3,
+      "pct_ps": 57.2,
+      "med_nci_pgi50": 4.5,
+      "med_nci_sel": 0.23,
+      "top_moas": {
+        "calcium channel blocker": 17,
+        "bacterial cell wall synthesis inhibitor": 6,
+        "cyclooxygenase inhibitor": 4
+      },
+      "examples": [
+        "sunitinib",
+        "LFM-A13",
+        "GSK429286A",
+        "BAM7"
+      ]
+    }
+  ],
+  "prism2_chem_vs_bio": {
+    "n_drugs": 1384,
+    "n_cells": 458,
+    "random_chem_cos": 0.612,
+    "random_bio_r": 0.003,
+    "moa_families": [
+      {
+        "moa": "Tubulin polymerization inhibitor",
+        "n": 27,
+        "chem_cos": 0.642,
+        "chem_1nn_pct": 44.4,
+        "bio_r": 0.299,
+        "bio_1nn_pct": 63.0
+      },
+      {
+        "moa": "mTOR inhibitor",
+        "n": 28,
+        "chem_cos": 0.702,
+        "chem_1nn_pct": 50.0,
+        "bio_r": 0.218,
+        "bio_1nn_pct": 75.0
+      },
+      {
+        "moa": "Topoisomerase inhibitor",
+        "n": 23,
+        "chem_cos": 0.697,
+        "chem_1nn_pct": 52.2,
+        "bio_r": 0.17,
+        "bio_1nn_pct": 60.9
+      },
+      {
+        "moa": "PARP inhibitor",
+        "n": 9,
+        "chem_cos": 0.7,
+        "chem_1nn_pct": 22.2,
+        "bio_r": 0.068,
+        "bio_1nn_pct": 44.4
+      },
+      {
+        "moa": "EGFR inhibitor",
+        "n": 69,
+        "chem_cos": 0.741,
+        "chem_1nn_pct": 71.0,
+        "bio_r": 0.084,
+        "bio_1nn_pct": 58.0
+      },
+      {
+        "moa": "MEK inhibitor",
+        "n": 18,
+        "chem_cos": 0.707,
+        "chem_1nn_pct": 83.3,
+        "bio_r": 0.322,
+        "bio_1nn_pct": 66.7
+      },
+      {
+        "moa": "HDAC inhibitor",
+        "n": 24,
+        "chem_cos": 0.701,
+        "chem_1nn_pct": 66.7,
+        "bio_r": 0.192,
+        "bio_1nn_pct": 54.2
+      },
+      {
+        "moa": "CDK inhibitor",
+        "n": 23,
+        "chem_cos": 0.674,
+        "chem_1nn_pct": 30.4,
+        "bio_r": 0.076,
+        "bio_1nn_pct": 34.8
+      },
+      {
+        "moa": "PI3K inhibitor",
+        "n": 28,
+        "chem_cos": 0.729,
+        "chem_1nn_pct": 53.6,
+        "bio_r": 0.131,
+        "bio_1nn_pct": 35.7
+      },
+      {
+        "moa": "Aurora kinase inhibitor",
+        "n": 23,
+        "chem_cos": 0.751,
+        "chem_1nn_pct": 39.1,
+        "bio_r": 0.248,
+        "bio_1nn_pct": 69.6
+      },
+      {
+        "moa": "HSP inhibitor",
+        "n": 16,
+        "chem_cos": 0.654,
+        "chem_1nn_pct": 62.5,
+        "bio_r": 0.167,
+        "bio_1nn_pct": 43.8
+      },
+      {
+        "moa": "Glucocorticoid agonist",
+        "n": 24,
+        "chem_cos": 0.878,
+        "chem_1nn_pct": 83.3,
+        "bio_r": 0.286,
+        "bio_1nn_pct": 75.0
+      },
+      {
+        "moa": "Adrenergic agonist",
+        "n": 13,
+        "chem_cos": 0.71,
+        "chem_1nn_pct": 69.2,
+        "bio_r": 0.017,
+        "bio_1nn_pct": 0.0
+      },
+      {
+        "moa": "Dopamine antagonist",
+        "n": 15,
+        "chem_cos": 0.665,
+        "chem_1nn_pct": 33.3,
+        "bio_r": 0.012,
+        "bio_1nn_pct": 0.0
+      }
+    ]
+  },
+  "activity_cliffs_prism2": {
+    "cos>=0.85": {
+      "n_pairs": 3336,
+      "pct_bio_r_lt_0.15": 76.3,
+      "pct_dAUC_gt_0.20": 42.9,
+      "med_bio_r": 0.035,
+      "med_dAUC": 0.163
+    },
+    "cos>=0.90": {
+      "n_pairs": 831,
+      "pct_bio_r_lt_0.15": 59.1,
+      "pct_dAUC_gt_0.20": 40.2,
+      "med_bio_r": 0.092,
+      "med_dAUC": 0.164
+    },
+    "cos>=0.95": {
+      "n_pairs": 179,
+      "pct_bio_r_lt_0.15": 40.8,
+      "pct_dAUC_gt_0.20": 33.5,
+      "med_bio_r": 0.198,
+      "med_dAUC": 0.139
+    }
+  },
+  "activity_cliffs_nci60_all_highcov": {
+    "n_drugs": 57269,
+    "cliffs": {
+      "cos>=0.90": {
+        "n_pairs": 298741,
+        "pct_gt_10x_GI50": 19.3,
+        "pct_gt_100x_GI50": 4.8,
+        "med_dGI50": 0.379,
+        "n_active_pairs": 267345,
+        "pct_active_bio_r_lt_0.15": 41.8
+      },
+      "cos>=0.95": {
+        "n_pairs": 56834,
+        "pct_gt_10x_GI50": 11.5,
+        "pct_gt_100x_GI50": 2.5,
+        "med_dGI50": 0.249,
+        "n_active_pairs": 52397,
+        "pct_active_bio_r_lt_0.15": 21.6
+      }
+    }
+  },
+  "elapsed_sec": 225.8
+}

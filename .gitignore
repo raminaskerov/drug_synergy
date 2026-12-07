@@ -1,0 +1,20 @@
+# Large data, embeddings & checkpoints
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.parquet
+*.pickle
+*.pkl
+*.zip
+*.tar.gz
+*.log
+
+# Python & IDE
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+checkpoints/
